@@ -1,0 +1,594 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2C481AAEABB2504DC1E87D96 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FB7368DF811BED3A46E689D5 /* Assets.xcassets */; };
+		5F461EFD40155144655E3018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22A51CE1A54E1FE2AEE425C3 /* Assets.xcassets */; };
+		0FEA0BDCE60DA978E0F12900 /* LiquidGlassComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12FD7723AFDC32F30EB1ACB6 /* LiquidGlassComponents.swift */; };
+		36820F0AD6CFBB4CE71CEAB1 /* ZoneGuardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BE694DD6D5B8C722965773 /* ZoneGuardTheme.swift */; };
+		32D718B4E9028A0888FB9CE1 /* PredictiveCoachingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D9701E9C87726D9C3C4C83 /* PredictiveCoachingEngine.swift */; };
+		B3F6E9EDA00E63D3FCC413A9 /* RecoveryTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA5B33C24B7BFD261A34A45 /* RecoveryTracker.swift */; };
+		897717D661A7004B9EC445C5 /* SplitTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60461DDDF0C5BEB31153912 /* SplitTracker.swift */; };
+		E9487D53F9EC82F3C535FEB4 /* ZoneCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3F06075E103759DA67D4EB9 /* ZoneCalculator.swift */; };
+		23D0E71A9A710248AFDED84E /* UnitsAndFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39C24E733BA3B9B7F1B96D4B /* UnitsAndFormatting.swift */; };
+		61195E0A81DEB4A29049247D /* HeartRateZoneModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F904F27B8E303398B46AA9B8 /* HeartRateZoneModels.swift */; };
+		3587DDEF50F17B7E9036B431 /* MetricsModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485D2ACBF94B8F2A7FC5642F /* MetricsModels.swift */; };
+		A6AC0C638CFD70A36F503E40 /* WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96E145D31E5EE857D521DACF /* WorkoutModels.swift */; };
+		E8883112E7282D30AC1CBB7B /* WorkoutProfileModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C23C24B0CE134F665980B6 /* WorkoutProfileModels.swift */; };
+		1317D9BEBD8AA4D23E40B7B7 /* ZoneGuardiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A3D80456CEBC18512551331 /* ZoneGuardiOSApp.swift */; };
+		708155766BCE909A73376734 /* iOSAppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8A5B074ED7A8B92EFE7776B /* iOSAppStore.swift */; };
+		3AF93F0201952F79D71A17B8 /* iOSConnectivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EED2B9B1709A3FEDE028E42 /* iOSConnectivityService.swift */; };
+		F7579801425E928EC5D9B911 /* iOSHealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7420560239F05A3916EC5BC9 /* iOSHealthKitService.swift */; };
+		0CCDB6D2CB338139973181DB /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D57A39E86B89A533D2B216 /* AnalyticsView.swift */; };
+		4F54042F2EB120611294A4BE /* AppSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA4601533826E2A721932DC /* AppSettingsView.swift */; };
+		A5D0B5DD1F0A374695B7DE5A /* HeartRateZoneSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4936152AC3743597E547EA4B /* HeartRateZoneSettingsView.swift */; };
+		2BE6F4611ED041FD9FB360C7 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2562D8AA6FC7EAC7BDF39F /* MainTabView.swift */; };
+		167385F085405DCDFC79BE1A /* RouteMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96FCB9DC6953EF3FAA3A3C27 /* RouteMapView.swift */; };
+		5DE6A1FABF75828E8FE25BF1 /* RunHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65A852A3C1E8E8006FFFD435 /* RunHistoryView.swift */; };
+		401AC555FA32FD5F9C90D22A /* SplashLaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFA0095DD0F1BCBD791D7BA5 /* SplashLaunchView.swift */; };
+		053EE21A0E76846E7AB6B9EA /* TodayDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CE22377155F04146F77D1F7 /* TodayDashboardView.swift */; };
+		C39A2730232058A70E917C48 /* WorkoutDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA970E6D39F720EBBA4F1696 /* WorkoutDetailView.swift */; };
+		C0DB52613DE445A247C26852 /* WorkoutPlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9686DA84904E60A45B013AE2 /* WorkoutPlannerView.swift */; };
+		EA653CBD3C91432E88CC1EE5 /* LiquidGlassComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12FD7723AFDC32F30EB1ACB6 /* LiquidGlassComponents.swift */; };
+		E88471E47ACBFED3BF927EB2 /* ZoneGuardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BE694DD6D5B8C722965773 /* ZoneGuardTheme.swift */; };
+		B9A04BA655300448493D48CE /* PredictiveCoachingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D9701E9C87726D9C3C4C83 /* PredictiveCoachingEngine.swift */; };
+		05BBB7D8E27BDDB67E71B549 /* RecoveryTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA5B33C24B7BFD261A34A45 /* RecoveryTracker.swift */; };
+		773EC90FBB37187CBC0B1DDB /* SplitTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60461DDDF0C5BEB31153912 /* SplitTracker.swift */; };
+		E9C3A6505A3D07CBED8BE367 /* ZoneCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3F06075E103759DA67D4EB9 /* ZoneCalculator.swift */; };
+		00BBC3616E689A7E4E588D23 /* UnitsAndFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39C24E733BA3B9B7F1B96D4B /* UnitsAndFormatting.swift */; };
+		2A7D3B9A63BAF8F89BC91E0F /* HeartRateZoneModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F904F27B8E303398B46AA9B8 /* HeartRateZoneModels.swift */; };
+		AE8F0960732E0C335445B867 /* MetricsModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485D2ACBF94B8F2A7FC5642F /* MetricsModels.swift */; };
+		4EFE0A3B521E54553ABB0730 /* WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96E145D31E5EE857D521DACF /* WorkoutModels.swift */; };
+		FF4FF0685EA3259454C3D777 /* WorkoutProfileModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C23C24B0CE134F665980B6 /* WorkoutProfileModels.swift */; };
+		5AE9D033D7123EB0339A87D4 /* ZoneGuardWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA7639DF6C71FC1337FCFAE /* ZoneGuardWatchApp.swift */; };
+		D47DC12BFA8E77716BE87213 /* AudioCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BFAF58BCEEAB1C56FD5A795 /* AudioCoach.swift */; };
+		5C32A07A656DA1E0A4F8D2BC /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54A5A31C559D1C4A75F423CF /* HapticManager.swift */; };
+		7440DDAF3B0DBD9D1CA80BC9 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7048296672468DF4C008A33D /* HealthKitManager.swift */; };
+		0A51A817D70E99C502893B0B /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5817DDA9BD96832C6ACCC7CA /* LocationManager.swift */; };
+		4279487FEEC9737984C66145 /* WatchConnectivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5609D1B1E4830E382D4424F /* WatchConnectivityService.swift */; };
+		8B5528620D9A75D0B39D89ED /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2CD8ECE6110528C727347F /* WorkoutManager.swift */; };
+		88F2F899F013D327E6A13D70 /* WorkoutPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 754B23493C6FD5B155D5DCAC /* WorkoutPersistence.swift */; };
+		8770886223FEA802A5310260 /* ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672964790E8FFA8A725237EC /* ActiveWorkoutView.swift */; };
+		0FCC7A93218221093ADBDE7C /* WatchCoachingPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A876CA6C390D91F5A5D4D4B9 /* WatchCoachingPage.swift */; };
+		E0468636F355DD485C99F34C /* WatchControlsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F9B09FBFF398AB4AD49BA7D /* WatchControlsPage.swift */; };
+		0D51F981932695C89EB81981 /* WatchHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AD4B4EA7AB346E9AF44FF33 /* WatchHomeView.swift */; };
+		CD3A0B03D16479083A71CBDB /* WatchMetricsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5285B29B19ABD21DF787237B /* WatchMetricsPage.swift */; };
+		0E56FD73862EF7C0DA30DA7A /* WatchPerformancePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 898342C79058BDE91B2469A6 /* WatchPerformancePage.swift */; };
+		F388A2E5802ACEAAB9039D8D /* WatchSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02ECC2F6E39BA0BA612DE457 /* WatchSettingsView.swift */; };
+		E75480C22ED7129B8700960D /* WatchSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FA4C1908056B0C7D8170AB6 /* WatchSummaryView.swift */; };
+		14F806D8DA6DD30C90BEB45F /* ZoneGuardWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = DD890309877128C640CCA0A6 /* ZoneGuardWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4B3E7806FEEEC2A27B594700 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B883014A838E653DB0573522 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1C78B8BE1F4332E27D5ABEC0;
+			remoteInfo = ZoneGuardWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		652368C414EF705A1EDF8AB0 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				14F806D8DA6DD30C90BEB45F /* ZoneGuardWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		12FD7723AFDC32F30EB1ACB6 /* LiquidGlassComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LiquidGlassComponents.swift"; path = "ZoneGuardShared/Design/LiquidGlassComponents.swift"; sourceTree = "<group>"; };
+		F2BE694DD6D5B8C722965773 /* ZoneGuardTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ZoneGuardTheme.swift"; path = "ZoneGuardShared/Design/ZoneGuardTheme.swift"; sourceTree = "<group>"; };
+		B3D9701E9C87726D9C3C4C83 /* PredictiveCoachingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PredictiveCoachingEngine.swift"; path = "ZoneGuardShared/Engine/PredictiveCoachingEngine.swift"; sourceTree = "<group>"; };
+		BEA5B33C24B7BFD261A34A45 /* RecoveryTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RecoveryTracker.swift"; path = "ZoneGuardShared/Engine/RecoveryTracker.swift"; sourceTree = "<group>"; };
+		D60461DDDF0C5BEB31153912 /* SplitTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SplitTracker.swift"; path = "ZoneGuardShared/Engine/SplitTracker.swift"; sourceTree = "<group>"; };
+		B3F06075E103759DA67D4EB9 /* ZoneCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ZoneCalculator.swift"; path = "ZoneGuardShared/Engine/ZoneCalculator.swift"; sourceTree = "<group>"; };
+		39C24E733BA3B9B7F1B96D4B /* UnitsAndFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UnitsAndFormatting.swift"; path = "ZoneGuardShared/Formatting/UnitsAndFormatting.swift"; sourceTree = "<group>"; };
+		F904F27B8E303398B46AA9B8 /* HeartRateZoneModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HeartRateZoneModels.swift"; path = "ZoneGuardShared/Models/HeartRateZoneModels.swift"; sourceTree = "<group>"; };
+		485D2ACBF94B8F2A7FC5642F /* MetricsModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MetricsModels.swift"; path = "ZoneGuardShared/Models/MetricsModels.swift"; sourceTree = "<group>"; };
+		96E145D31E5EE857D521DACF /* WorkoutModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WorkoutModels.swift"; path = "ZoneGuardShared/Models/WorkoutModels.swift"; sourceTree = "<group>"; };
+		A5C23C24B0CE134F665980B6 /* WorkoutProfileModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WorkoutProfileModels.swift"; path = "ZoneGuardShared/Models/WorkoutProfileModels.swift"; sourceTree = "<group>"; };
+		3FA7639DF6C71FC1337FCFAE /* ZoneGuardWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ZoneGuardWatchApp.swift"; path = "ZoneGuardWatch/App/ZoneGuardWatchApp.swift"; sourceTree = "<group>"; };
+		5BFAF58BCEEAB1C56FD5A795 /* AudioCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AudioCoach.swift"; path = "ZoneGuardWatch/Services/AudioCoach.swift"; sourceTree = "<group>"; };
+		54A5A31C559D1C4A75F423CF /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HapticManager.swift"; path = "ZoneGuardWatch/Services/HapticManager.swift"; sourceTree = "<group>"; };
+		7048296672468DF4C008A33D /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HealthKitManager.swift"; path = "ZoneGuardWatch/Services/HealthKitManager.swift"; sourceTree = "<group>"; };
+		5817DDA9BD96832C6ACCC7CA /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LocationManager.swift"; path = "ZoneGuardWatch/Services/LocationManager.swift"; sourceTree = "<group>"; };
+		B5609D1B1E4830E382D4424F /* WatchConnectivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WatchConnectivityService.swift"; path = "ZoneGuardWatch/Services/WatchConnectivityService.swift"; sourceTree = "<group>"; };
+		CE2CD8ECE6110528C727347F /* WorkoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WorkoutManager.swift"; path = "ZoneGuardWatch/Services/WorkoutManager.swift"; sourceTree = "<group>"; };
+		754B23493C6FD5B155D5DCAC /* WorkoutPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WorkoutPersistence.swift"; path = "ZoneGuardWatch/Services/WorkoutPersistence.swift"; sourceTree = "<group>"; };
+		672964790E8FFA8A725237EC /* ActiveWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ActiveWorkoutView.swift"; path = "ZoneGuardWatch/Views/ActiveWorkoutView.swift"; sourceTree = "<group>"; };
+		A876CA6C390D91F5A5D4D4B9 /* WatchCoachingPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WatchCoachingPage.swift"; path = "ZoneGuardWatch/Views/WatchCoachingPage.swift"; sourceTree = "<group>"; };
+		3F9B09FBFF398AB4AD49BA7D /* WatchControlsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WatchControlsPage.swift"; path = "ZoneGuardWatch/Views/WatchControlsPage.swift"; sourceTree = "<group>"; };
+		2AD4B4EA7AB346E9AF44FF33 /* WatchHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WatchHomeView.swift"; path = "ZoneGuardWatch/Views/WatchHomeView.swift"; sourceTree = "<group>"; };
+		5285B29B19ABD21DF787237B /* WatchMetricsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WatchMetricsPage.swift"; path = "ZoneGuardWatch/Views/WatchMetricsPage.swift"; sourceTree = "<group>"; };
+		898342C79058BDE91B2469A6 /* WatchPerformancePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WatchPerformancePage.swift"; path = "ZoneGuardWatch/Views/WatchPerformancePage.swift"; sourceTree = "<group>"; };
+		02ECC2F6E39BA0BA612DE457 /* WatchSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WatchSettingsView.swift"; path = "ZoneGuardWatch/Views/WatchSettingsView.swift"; sourceTree = "<group>"; };
+		0FA4C1908056B0C7D8170AB6 /* WatchSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WatchSummaryView.swift"; path = "ZoneGuardWatch/Views/WatchSummaryView.swift"; sourceTree = "<group>"; };
+		5A3D80456CEBC18512551331 /* ZoneGuardiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ZoneGuardiOSApp.swift"; path = "ZoneGuardiOS/App/ZoneGuardiOSApp.swift"; sourceTree = "<group>"; };
+		C8A5B074ED7A8B92EFE7776B /* iOSAppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "iOSAppStore.swift"; path = "ZoneGuardiOS/Services/iOSAppStore.swift"; sourceTree = "<group>"; };
+		3EED2B9B1709A3FEDE028E42 /* iOSConnectivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "iOSConnectivityService.swift"; path = "ZoneGuardiOS/Services/iOSConnectivityService.swift"; sourceTree = "<group>"; };
+		7420560239F05A3916EC5BC9 /* iOSHealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "iOSHealthKitService.swift"; path = "ZoneGuardiOS/Services/iOSHealthKitService.swift"; sourceTree = "<group>"; };
+		62D57A39E86B89A533D2B216 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnalyticsView.swift"; path = "ZoneGuardiOS/Views/AnalyticsView.swift"; sourceTree = "<group>"; };
+		BCA4601533826E2A721932DC /* AppSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppSettingsView.swift"; path = "ZoneGuardiOS/Views/AppSettingsView.swift"; sourceTree = "<group>"; };
+		4936152AC3743597E547EA4B /* HeartRateZoneSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HeartRateZoneSettingsView.swift"; path = "ZoneGuardiOS/Views/HeartRateZoneSettingsView.swift"; sourceTree = "<group>"; };
+		DB2562D8AA6FC7EAC7BDF39F /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MainTabView.swift"; path = "ZoneGuardiOS/Views/MainTabView.swift"; sourceTree = "<group>"; };
+		96FCB9DC6953EF3FAA3A3C27 /* RouteMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RouteMapView.swift"; path = "ZoneGuardiOS/Views/RouteMapView.swift"; sourceTree = "<group>"; };
+		65A852A3C1E8E8006FFFD435 /* RunHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RunHistoryView.swift"; path = "ZoneGuardiOS/Views/RunHistoryView.swift"; sourceTree = "<group>"; };
+		EFA0095DD0F1BCBD791D7BA5 /* SplashLaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SplashLaunchView.swift"; path = "ZoneGuardiOS/Views/SplashLaunchView.swift"; sourceTree = "<group>"; };
+		8CE22377155F04146F77D1F7 /* TodayDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TodayDashboardView.swift"; path = "ZoneGuardiOS/Views/TodayDashboardView.swift"; sourceTree = "<group>"; };
+		FA970E6D39F720EBBA4F1696 /* WorkoutDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WorkoutDetailView.swift"; path = "ZoneGuardiOS/Views/WorkoutDetailView.swift"; sourceTree = "<group>"; };
+		9686DA84904E60A45B013AE2 /* WorkoutPlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WorkoutPlannerView.swift"; path = "ZoneGuardiOS/Views/WorkoutPlannerView.swift"; sourceTree = "<group>"; };
+		04D4AB1F2B483C34F027AFD8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "ZoneGuardiOS/App/Info.plist"; sourceTree = "<group>"; };
+		530706D8AD804AEA8263B897 /* ZoneGuardiOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = "ZoneGuardiOS.entitlements"; path = "ZoneGuardiOS/App/ZoneGuardiOS.entitlements"; sourceTree = "<group>"; };
+		FB7368DF811BED3A46E689D5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "ZoneGuardiOS/App/Assets.xcassets"; sourceTree = "<group>"; };
+		68BA81A4A3207483E12F12B1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "ZoneGuardWatch/App/Info.plist"; sourceTree = "<group>"; };
+		6E3FD9C3E026DD565F450E82 /* ZoneGuardWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = "ZoneGuardWatch.entitlements"; path = "ZoneGuardWatch/App/ZoneGuardWatch.entitlements"; sourceTree = "<group>"; };
+		22A51CE1A54E1FE2AEE425C3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "ZoneGuardWatch/App/Assets.xcassets"; sourceTree = "<group>"; };
+		8842D86B07BE71BA551ACF95 /* ZoneGuardiOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZoneGuardiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD890309877128C640CCA0A6 /* ZoneGuardWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZoneGuardWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6C2F71B9B7A222044558E1C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7F7879BA895EF19C17C7CFB8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EBF12E5DB2A63F50159B52C2 = {
+			isa = PBXGroup;
+			children = (
+				16094B1D8470B3CB24EE039E /* ZoneGuardShared */,
+				CB2273505460AB862180ACD2 /* ZoneGuardiOS */,
+				B9A85BABDB3C3787A6493630 /* ZoneGuardWatch */,
+				CF5134A28ED8E3077E46B4E8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		16094B1D8470B3CB24EE039E /* ZoneGuardShared */ = {
+			isa = PBXGroup;
+			children = (
+				12FD7723AFDC32F30EB1ACB6 /* LiquidGlassComponents.swift */,
+				F2BE694DD6D5B8C722965773 /* ZoneGuardTheme.swift */,
+				B3D9701E9C87726D9C3C4C83 /* PredictiveCoachingEngine.swift */,
+				BEA5B33C24B7BFD261A34A45 /* RecoveryTracker.swift */,
+				D60461DDDF0C5BEB31153912 /* SplitTracker.swift */,
+				B3F06075E103759DA67D4EB9 /* ZoneCalculator.swift */,
+				39C24E733BA3B9B7F1B96D4B /* UnitsAndFormatting.swift */,
+				F904F27B8E303398B46AA9B8 /* HeartRateZoneModels.swift */,
+				485D2ACBF94B8F2A7FC5642F /* MetricsModels.swift */,
+				96E145D31E5EE857D521DACF /* WorkoutModels.swift */,
+				A5C23C24B0CE134F665980B6 /* WorkoutProfileModels.swift */,
+			);
+			name = ZoneGuardShared;
+			sourceTree = "<group>";
+		};
+		CB2273505460AB862180ACD2 /* ZoneGuardiOS */ = {
+			isa = PBXGroup;
+			children = (
+				5A3D80456CEBC18512551331 /* ZoneGuardiOSApp.swift */,
+				C8A5B074ED7A8B92EFE7776B /* iOSAppStore.swift */,
+				3EED2B9B1709A3FEDE028E42 /* iOSConnectivityService.swift */,
+				7420560239F05A3916EC5BC9 /* iOSHealthKitService.swift */,
+				62D57A39E86B89A533D2B216 /* AnalyticsView.swift */,
+				BCA4601533826E2A721932DC /* AppSettingsView.swift */,
+				4936152AC3743597E547EA4B /* HeartRateZoneSettingsView.swift */,
+				DB2562D8AA6FC7EAC7BDF39F /* MainTabView.swift */,
+				96FCB9DC6953EF3FAA3A3C27 /* RouteMapView.swift */,
+				65A852A3C1E8E8006FFFD435 /* RunHistoryView.swift */,
+				EFA0095DD0F1BCBD791D7BA5 /* SplashLaunchView.swift */,
+				8CE22377155F04146F77D1F7 /* TodayDashboardView.swift */,
+				FA970E6D39F720EBBA4F1696 /* WorkoutDetailView.swift */,
+				9686DA84904E60A45B013AE2 /* WorkoutPlannerView.swift */,
+				04D4AB1F2B483C34F027AFD8 /* Info.plist */,
+				530706D8AD804AEA8263B897 /* ZoneGuardiOS.entitlements */,
+				FB7368DF811BED3A46E689D5 /* Assets.xcassets */,
+			);
+			name = ZoneGuardiOS;
+			sourceTree = "<group>";
+		};
+		B9A85BABDB3C3787A6493630 /* ZoneGuardWatch */ = {
+			isa = PBXGroup;
+			children = (
+				3FA7639DF6C71FC1337FCFAE /* ZoneGuardWatchApp.swift */,
+				5BFAF58BCEEAB1C56FD5A795 /* AudioCoach.swift */,
+				54A5A31C559D1C4A75F423CF /* HapticManager.swift */,
+				7048296672468DF4C008A33D /* HealthKitManager.swift */,
+				5817DDA9BD96832C6ACCC7CA /* LocationManager.swift */,
+				B5609D1B1E4830E382D4424F /* WatchConnectivityService.swift */,
+				CE2CD8ECE6110528C727347F /* WorkoutManager.swift */,
+				754B23493C6FD5B155D5DCAC /* WorkoutPersistence.swift */,
+				672964790E8FFA8A725237EC /* ActiveWorkoutView.swift */,
+				A876CA6C390D91F5A5D4D4B9 /* WatchCoachingPage.swift */,
+				3F9B09FBFF398AB4AD49BA7D /* WatchControlsPage.swift */,
+				2AD4B4EA7AB346E9AF44FF33 /* WatchHomeView.swift */,
+				5285B29B19ABD21DF787237B /* WatchMetricsPage.swift */,
+				898342C79058BDE91B2469A6 /* WatchPerformancePage.swift */,
+				02ECC2F6E39BA0BA612DE457 /* WatchSettingsView.swift */,
+				0FA4C1908056B0C7D8170AB6 /* WatchSummaryView.swift */,
+				68BA81A4A3207483E12F12B1 /* Info.plist */,
+				6E3FD9C3E026DD565F450E82 /* ZoneGuardWatch.entitlements */,
+				22A51CE1A54E1FE2AEE425C3 /* Assets.xcassets */,
+			);
+			name = ZoneGuardWatch;
+			sourceTree = "<group>";
+		};
+		CF5134A28ED8E3077E46B4E8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8842D86B07BE71BA551ACF95 /* ZoneGuardiOS.app */,
+				DD890309877128C640CCA0A6 /* ZoneGuardWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4E75D9637D58D516B2960EC4 /* ZoneGuardiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0E68DEF4B0577898C60EC8C2 /* Build configuration list for PBXNativeTarget "ZoneGuardiOS" */;
+			buildPhases = (
+				D15A793F395EA3B03A92CF33 /* Sources */,
+				6C2F71B9B7A222044558E1C4 /* Frameworks */,
+				81BF3C5E9465E28080CDA14B /* Resources */,
+				652368C414EF705A1EDF8AB0 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45E6CAF762C60A5749762BA0 /* PBXTargetDependency */,
+			);
+			name = ZoneGuardiOS;
+			productName = ZoneGuardiOS;
+			productReference = 8842D86B07BE71BA551ACF95 /* ZoneGuardiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1C78B8BE1F4332E27D5ABEC0 /* ZoneGuardWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E5A4EFE05D2DF4A512D3F04 /* Build configuration list for PBXNativeTarget "ZoneGuardWatch" */;
+			buildPhases = (
+				C9D2A912A93488D46AF61EC5 /* Sources */,
+				7F7879BA895EF19C17C7CFB8 /* Frameworks */,
+				6FB6F0A97725736D0CEC064B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZoneGuardWatch;
+			productName = ZoneGuardWatch;
+			productReference = DD890309877128C640CCA0A6 /* ZoneGuardWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B883014A838E653DB0573522 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					4E75D9637D58D516B2960EC4 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					1C78B8BE1F4332E27D5ABEC0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E0652FCB6A8FDCDFA76218D3 /* Build configuration list for PBXProject "ZoneGuard" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EBF12E5DB2A63F50159B52C2;
+			productRefGroup = CF5134A28ED8E3077E46B4E8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4E75D9637D58D516B2960EC4 /* ZoneGuardiOS */,
+				1C78B8BE1F4332E27D5ABEC0 /* ZoneGuardWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		81BF3C5E9465E28080CDA14B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C481AAEABB2504DC1E87D96 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6FB6F0A97725736D0CEC064B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F461EFD40155144655E3018 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D15A793F395EA3B03A92CF33 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0FEA0BDCE60DA978E0F12900,
+				36820F0AD6CFBB4CE71CEAB1,
+				32D718B4E9028A0888FB9CE1,
+				B3F6E9EDA00E63D3FCC413A9,
+				897717D661A7004B9EC445C5,
+				E9487D53F9EC82F3C535FEB4,
+				23D0E71A9A710248AFDED84E,
+				61195E0A81DEB4A29049247D,
+				3587DDEF50F17B7E9036B431,
+				A6AC0C638CFD70A36F503E40,
+				E8883112E7282D30AC1CBB7B,
+				1317D9BEBD8AA4D23E40B7B7,
+				708155766BCE909A73376734,
+				3AF93F0201952F79D71A17B8,
+				F7579801425E928EC5D9B911,
+				0CCDB6D2CB338139973181DB,
+				4F54042F2EB120611294A4BE,
+				A5D0B5DD1F0A374695B7DE5A,
+				2BE6F4611ED041FD9FB360C7,
+				167385F085405DCDFC79BE1A,
+				5DE6A1FABF75828E8FE25BF1,
+				401AC555FA32FD5F9C90D22A,
+				053EE21A0E76846E7AB6B9EA,
+				C39A2730232058A70E917C48,
+				C0DB52613DE445A247C26852,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9D2A912A93488D46AF61EC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA653CBD3C91432E88CC1EE5,
+				E88471E47ACBFED3BF927EB2,
+				B9A04BA655300448493D48CE,
+				05BBB7D8E27BDDB67E71B549,
+				773EC90FBB37187CBC0B1DDB,
+				E9C3A6505A3D07CBED8BE367,
+				00BBC3616E689A7E4E588D23,
+				2A7D3B9A63BAF8F89BC91E0F,
+				AE8F0960732E0C335445B867,
+				4EFE0A3B521E54553ABB0730,
+				FF4FF0685EA3259454C3D777,
+				5AE9D033D7123EB0339A87D4,
+				D47DC12BFA8E77716BE87213,
+				5C32A07A656DA1E0A4F8D2BC,
+				7440DDAF3B0DBD9D1CA80BC9,
+				0A51A817D70E99C502893B0B,
+				4279487FEEC9737984C66145,
+				8B5528620D9A75D0B39D89ED,
+				88F2F899F013D327E6A13D70,
+				8770886223FEA802A5310260,
+				0FCC7A93218221093ADBDE7C,
+				E0468636F355DD485C99F34C,
+				0D51F981932695C89EB81981,
+				CD3A0B03D16479083A71CBDB,
+				0E56FD73862EF7C0DA30DA7A,
+				F388A2E5802ACEAAB9039D8D,
+				E75480C22ED7129B8700960D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		45E6CAF762C60A5749762BA0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1C78B8BE1F4332E27D5ABEC0 /* ZoneGuardWatch */;
+			targetProxy = 4B3E7806FEEEC2A27B594700 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AB885B65A9AA03ED5AB75A5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		36A31DD36A607ABBA1216E1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A9B4EB93F2A5A0F78CAF038C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ZoneGuardiOS/App/ZoneGuardiOS.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ZoneGuardiOS/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zoneguard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		753AECEBBD1EAA3F38B2B6AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ZoneGuardiOS/App/ZoneGuardiOS.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ZoneGuardiOS/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zoneguard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		EEF20B39E3838834FB027084 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ZoneGuardWatch/App/ZoneGuardWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ZoneGuardWatch/App/Info.plist;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.zoneguard;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zoneguard.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				TARGETED_DEVICE_FAMILY = "4";
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		C36119C5DF7AF00E5A08A7ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ZoneGuardWatch/App/ZoneGuardWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ZoneGuardWatch/App/Info.plist;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.zoneguard;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.zoneguard.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				TARGETED_DEVICE_FAMILY = "4";
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E0652FCB6A8FDCDFA76218D3 /* Build configuration list for PBXProject "ZoneGuard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB885B65A9AA03ED5AB75A5E /* Debug */,
+				36A31DD36A607ABBA1216E1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0E68DEF4B0577898C60EC8C2 /* Build configuration list for PBXNativeTarget "ZoneGuardiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9B4EB93F2A5A0F78CAF038C /* Debug */,
+				753AECEBBD1EAA3F38B2B6AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8E5A4EFE05D2DF4A512D3F04 /* Build configuration list for PBXNativeTarget "ZoneGuardWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEF20B39E3838834FB027084 /* Debug */,
+				C36119C5DF7AF00E5A08A7ED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B883014A838E653DB0573522 /* Project object */;
+}
